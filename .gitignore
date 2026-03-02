@@ -1,0 +1,11 @@
+# Virtual environment folder
+.venv/
+
+# Articles folder
+articles/
+
+# Env file
+.env
+
+# Other files
+__pycache__/
